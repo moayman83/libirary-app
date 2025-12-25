@@ -1,0 +1,4 @@
+id,title,status
+1,Python Basics,Available
+2,Data Science 101,Available
+3,Algorithms,Available
